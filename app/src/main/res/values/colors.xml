@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Semantic status colors -->
+    <color name="status_ok">#1B8A4C</color>
+    <color name="status_error">#C0392B</color>
+    <color name="status_warning">#E67E22</color>
+
+    <!-- Material brand seed (used in dynamic color fallback) -->
+    <color name="seed">#6750A4</color>
+</resources>

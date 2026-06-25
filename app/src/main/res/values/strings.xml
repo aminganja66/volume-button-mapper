@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Volume Button Mapper</string>
+    <string name="accessibility_service_label">Volume Button Mapper</string>
+    <string name="accessibility_service_description">Intercepts Volume Up and Volume Down hardware buttons to perform custom actions like locking the screen, opening the camera, or toggling the flashlight.</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status card -->
+    <string name="status_title">Status</string>
+    <string name="status_accessibility_label">Accessibility Service</string>
+    <string name="status_accessibility_disabled">Disabled — tap Fix to enable</string>
+    <string name="status_accessibility_running">Running and intercepting buttons</string>
+    <string name="status_accessibility_enabled">Enabled but not running</string>
+    <string name="status_battery_label">Battery Optimization</string>
+    <string name="status_battery_ignored">Ignored — service will stay alive</string>
+    <string name="status_battery_optimized">Not ignored — service may be killed</string>
+
+    <!-- Button cards -->
+    <string name="card_volume_up">Volume Up</string>
+    <string name="card_volume_down">Volume Down</string>
+    <string name="press_single">Single</string>
+    <string name="press_double">Double</string>
+    <string name="press_long">Long</string>
+    <string name="action_none_hint">Tap to assign action…</string>
+
+    <!-- Action picker -->
+    <string name="app_picker_title">Choose App</string>
+    <string name="app_picker_search_hint">Search apps…</string>
+
+    <!-- Settings -->
+    <string name="settings_section_service">Service</string>
+    <string name="settings_section_timing">Timing</string>
+    <string name="settings_section_data">Configuration</string>
+    <string name="setting_start_on_boot">Start on Boot</string>
+    <string name="setting_start_on_boot_desc">Prompt to re-enable service after device restarts</string>
+    <string name="setting_vibrate">Vibrate on Action</string>
+    <string name="setting_vibrate_desc">Brief haptic feedback when a button action fires</string>
+    <string name="setting_sound">Sound Feedback</string>
+    <string name="setting_sound_desc">Play a click sound when an action fires</string>
+    <string name="setting_double_delay">Double-press window</string>
+    <string name="setting_long_duration">Long-press threshold</string>
+    <string name="setting_ms_value">%d ms</string>
+
+    <!-- Buttons -->
+    <string name="btn_fix">Fix</string>
+    <string name="btn_export">Export Settings</string>
+    <string name="btn_import">Import Settings</string>
+    <string name="btn_reset">Reset All Mappings</string>
+
+    <!-- Dialogs -->
+    <string name="export_title">Exported Configuration</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="import_title">Import Configuration</string>
+    <string name="import_hint">Paste exported JSON here…</string>
+    <string name="import_action">Import</string>
+    <string name="import_success">Settings imported successfully</string>
+    <string name="reset_title">Reset All?</string>
+    <string name="reset_message">This will remove all button mappings and restore default settings. This cannot be undone.</string>
+    <string name="reset_confirm">Reset</string>
+    <string name="reset_done">All settings reset to defaults</string>
+</resources>
